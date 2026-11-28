@@ -29,4 +29,4 @@ Before anything is added, it goes through the [publishing checklist](PUBLISHING-
 
 ## Contact
 
-[CyberSafe Coach](https://cybersafecoach.co.uk)
+[LinkedIn](https://www.linkedin.com/in/lee-lawrenson-2b41055a/) · [CyberSafe Coach](https://cybersafecoach.co.uk)
