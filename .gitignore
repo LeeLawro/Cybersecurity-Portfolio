@@ -1,0 +1,26 @@
+# Evidence files stay offline. Publish hashes, not the files.
+*.E01
+*.e01
+*.Ex01
+*.dd
+*.raw
+*.img
+*.mem
+*.vmem
+*.dmp
+*.lime
+*.pcap
+*.pcapng
+*.cap
+*.evtx
+*.ova
+*.vdi
+*.vmdk
+
+# Secrets and local clutter
+.env
+*.key
+*.pem
+Thumbs.db
+desktop.ini
+.DS_Store
