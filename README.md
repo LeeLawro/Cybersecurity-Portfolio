@@ -12,6 +12,7 @@ Each piece comes from a dated learning log. Every session is recorded with the h
 | 2 | [Suspicious login investigation](02-suspicious-login-investigation/) | SIEM searching (Splunk, Sentinel and KQL), building a timeline, incident response | Due May 2027 |
 | 3 | [Forensic investigation of a disk image](03-disk-image-forensics/) | Acquisition, hashing, chain of custody, Autopsy, memory analysis with Volatility | Due August 2027 |
 | 4 | [Purple team: attack and investigate my own lab](04-purple-team-lab/) | Running a controlled attack, then detecting and investigating it as a defender | Due November 2027 |
+| 5 | [Security health check of a small business web estate](05-small-business-security-health-check/) | Authorised testing, checking findings by hand, risk rating, report writing, fixing and retesting | In progress |
 
 ## About me
 
